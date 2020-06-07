@@ -3,6 +3,9 @@
 
 El patrón Circuit Breaker permite definir políticas de tolerancia a fallos en aplicaciones de microservicio. Para efectos del ejemplo se realiza con Hystrix (De SpringCloud)
 para más información sobre el tema en:[https://www.oscarblancarteblog.com/2018/12/04/circuit-breaker-pattern/](url_circuit_breaker)
+
+para ver el ejemplo de código [aquí](https://github.com/tecnologias-aprendizaje/curso-udemy-microservicios/commit/87e4552fd3f086af3f83ed04371d33474fdeffdd)
+
 En este caso lo que haremos es: 
 1. Instalar dependencias e incluirlas en el proyecto, 2. Modificar servicio para que falle y 3. Generar método alternativo
 ## SOLUCIÓN
