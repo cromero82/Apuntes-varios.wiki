@@ -3,10 +3,10 @@ El patrón Circuit Breaker permite definir políticas de tolerancia a fallos en 
 1. Instalar dependencias e incluirlas en el proyecto, 2. Modificar servicio para que falle y 3. Generar método alternativo
 
 1. Instalar dependencias e incluirlas en el proyecto
-`<dependency>
-            <groupId>org.springframework.cloud</groupId>
-            <artifactId>spring-cloud-starter-netflix-hystrix</artifactId>
-        </dependency>`
+<dependency>
+    <groupId>org.springframework.cloud</groupId>
+    <artifactId>spring-cloud-starter-netflix-hystrix</artifactId>
+ </dependency>
 2. Modificar servicio para que falle
 
 3. Generar método alternativo
